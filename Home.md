@@ -12,7 +12,8 @@
 
 ## 3. Buat initialValues yang akan digunakan pada form.
 
-```const initialValues = {
+```
+const initialValues = {
   username: '',
   password: '',
 };
@@ -20,7 +21,8 @@
 
 ## 4. Buat Validation Schema
 
-```const validationSchema = {
+```
+const validationSchema = {
   username: (value: string) => {
     if (!value) {
       return 'Username is required';
@@ -47,7 +49,8 @@ const onSubmit = async (formValues: FormValues) => {
 
 ## 6. Panggil useCustomForm dan berikan props yang diperlukan.
 
-```const { handleSubmit, handleChange, values, errors, isSubmitting, resetForm } =
+```
+const { handleSubmit, handleChange, values, errors, isSubmitting, resetForm } =
   useCustomForm({
     initialValues,
     onSubmit,
