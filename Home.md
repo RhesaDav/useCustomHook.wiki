@@ -1,5 +1,7 @@
 # UseCustomForm
 
+``Ga usah pake step 1 dan 2 karena belum ku publish di npm``
+
 ##  1. Initialisasi
 
 ```yarn add use-custom-form```
