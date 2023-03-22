@@ -38,7 +38,8 @@
 
 ## 5. Buat onSubmit function untuk menghandle ketika form di submit.
 
-```const onSubmit = async (formValues: FormValues) => {
+```
+const onSubmit = async (formValues: FormValues) => {
   // implement your form submission logic here
   console.log(formValues);
 };
